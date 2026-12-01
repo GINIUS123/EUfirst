@@ -168,6 +168,7 @@ EU-built AI tools for documents, collaboration, and daily work.
 | [Nextcloud](https://nextcloud.com) | 🇩🇪 Germany | Self-hosted collaboration platform with AI features — smart inbox, text generation, image recognition, assistant | `OSS` `FREE` `SELF-HOST` |
 | [CryptPad](https://cryptpad.org) | 🇫🇷 France | End-to-end encrypted docs, spreadsheets, presentations, kanban. Zero-knowledge architecture | `OSS` `FREE` `SELF-HOST` |
 | [AppFlowy](https://appflowy.io) | Community | Open-source Notion alternative. Self-hostable. AI features in development | `OSS` `FREE` `SELF-HOST` |
+| [Discontinue](https://discontinue.dev) | 🇦🇹 Austria | AI automation platform for hotels connecting PMS, locks, guest comms and accounting with configurable agents and reports. Servers, agents and AI models run in the EU | `FREE` |
 
 ---
 
