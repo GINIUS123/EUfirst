@@ -110,6 +110,7 @@ EU-hosted alternatives to ChatGPT, Claude, and Gemini.
 | [Le Chat](https://chat.mistral.ai) | 🇫🇷 France | Mistral's consumer AI assistant. Web search, code generation, image understanding. Free, EU-hosted | `FREE` |
 | [HuggingChat](https://huggingface.co/chat) | 🇫🇷 France | Open-source chat interface with multiple model options. Runs on HuggingFace's EU infrastructure | `OSS` `FREE` |
 | [TextCortex](https://textcortex.com) | 🇩🇪 Germany | AI writing and productivity assistant for business. Browser extension, API, integrations | `FREE` `API` |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. | Productivity |
 
 ---
 
