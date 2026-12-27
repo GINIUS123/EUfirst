@@ -130,6 +130,7 @@ EU-headquartered providers for hosting AI workloads. No US hyperscalers.
 | [Fuga Cloud](https://fuga.cloud) | 🇳🇱 Netherlands | OpenStack-based cloud. Amsterdam data center. Dutch-owned | `API` |
 | [Gcore](https://gcore.com) | 🇱🇺 Luxembourg | Edge cloud, CDN, and AI inference. EU-headquartered. Strong edge network across Europe | `API` |
 | [Infomaniak](https://infomaniak.com) | 🇨🇭 Switzerland | Swiss cloud and hosting. Runs on 100% renewable energy. Privacy-first approach | `API` |
+| [GreenPT API](https://greenpt.com/api) | 🇳🇱 Netherlands | OpenAI-compatible inference for open-weight models. Requests run in the EU by default, with a separate US endpoint available | `API` |
 
 ---
 
