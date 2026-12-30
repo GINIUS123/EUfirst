@@ -329,6 +329,7 @@ Run AI on your own EU infrastructure for maximum sovereignty. Combine these with
 - [EU Alternative](https://eualternative.eu/) — EU SaaS alternatives
 - [GoEuropean](https://goeuropean.org/) — Community-driven EU product directory with browser extension
 - [Switch-to.eu](https://switch-to.eu/) — EU tech swap recommendations
+- [EU Alts](https://eualts.eu/) — European software directory with sourced company, ownership and hosting facts per listing
 
 ### Communities
 
